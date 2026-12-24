@@ -1,7 +1,14 @@
-from beanie_batteries_queue.queue import Queue
-from beanie_batteries_queue.runner import Runner
-from beanie_batteries_queue.task import Task, State, Priority, DependencyType
-from beanie_batteries_queue.worker import Worker
+"""Deprecated: the queue is part of Beanie, import it from ``beanie.queue``."""
+
+from beanie.queue import (
+    DependencyType,
+    Priority,
+    Queue,
+    Runner,
+    State,
+    Task,
+    Worker,
+)
 
 __all__ = [
     "Task",
@@ -12,4 +19,4 @@ __all__ = [
     "Priority",
     "DependencyType",
 ]
-__version__ = "0.4.0"
+__version__ = "0.5.0"
