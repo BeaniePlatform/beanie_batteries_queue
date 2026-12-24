@@ -5,7 +5,7 @@
 Install Beanie and change your imports:
 
 ```shell
-pip install "beanie>=2.4.0"
+pip install "beanie>=2.4.0,<3"
 ```
 
 | Before                                                        | After                                               |
@@ -14,7 +14,8 @@ pip install "beanie>=2.4.0"
 | `from beanie_batteries_queue.scheduled_task import ScheduledTask` | `from beanie.queue.scheduled_task import ScheduledTask` |
 
 Version 0.5.0 is the last release of this package. It contains no code of its own: it depends on
-`beanie>=2.4.0` and re-exports `beanie.queue`, so existing imports keep working. It requires
+`beanie>=2.4.0,<3` and re-exports `beanie.queue`, so existing imports keep working. Beanie 3 has a different queue,
+which this package does not wrap. It requires
 Python 3.10 or newer, as Beanie does.
 
 The documentation is in the [Beanie docs](https://beanie-odm.dev/), section Batteries, Queue. The source code
