@@ -10,6 +10,12 @@ from beanie.queue import (
     Worker,
 )
 
+# 0.4.0 bound these submodules on import: ``package.task.State`` works
+from beanie_batteries_queue import queue as queue
+from beanie_batteries_queue import runner as runner
+from beanie_batteries_queue import task as task
+from beanie_batteries_queue import worker as worker
+
 __all__ = [
     "Task",
     "Queue",
